@@ -1,3 +1,4 @@
+```
 Why is this version fast:
 1.conditional move on modern x86 processors
 outperforms fancy branchless minimum/maximum
@@ -14,3 +15,4 @@ provides zero-overhead interface without
 counters than outperforms radix on small
 arrays and always fits within a single 
 cache line(i.e. always in L1 cache)
+```
